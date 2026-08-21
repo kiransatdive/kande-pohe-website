@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Amita:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand-cyan: #5bc0de;
+  --color-brand-cyan-hover: #46b8c8;
+  --color-brand-primary: #ea0a44;
+  --color-brand-primary-hover: #d1093c;
+  --color-brand-logo: #c9383f;
+  --font-outfit: "Outfit", sans-serif;
+  --font-amita: "Amita", serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-outfit);
+  }
+}
